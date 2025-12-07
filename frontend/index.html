@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Weather App</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-y9NsEMMphpsdwJpV4nEoeCtfWwaP42gnikIzeXih6VkBpFtCrflLMSRJ+XK2PrwQ8KkP0jmKXfQer1pElJr8eA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="light">
+    <div class="card light card-entrance">
+      <div class="header">
+        <h2>🌤️Accurate Weather</h2>
+        <button id="themeToggle" class="icon-btn" onclick="toggleTheme()">
+          <span id="themeIcon" class="theme-emoji">☀️</span>
+        </button>
+      </div>
+      <h5>Get the latest weather information for your city</h5>
+      <div class="search-container">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter city name"
+          onkeypress="if (event.key === 'Enter') getWeather();"
+        />
+        <button onclick="getWeather()">Get Weather</button>
+      </div>
+      <div id="spinner"></div>
+      <h3 id="result"></h3>
+      <footer class="card-footer">
+        Powered by
+        <a href="https://openweathermap.org" target="_blank">OpenWeatherMap</a>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
